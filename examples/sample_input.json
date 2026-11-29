@@ -1,0 +1,58 @@
+[
+  {
+    "date": "2026-11-18",
+    "merchant": "北京烤鸭店",
+    "amount": 238.00,
+    "category": "餐饮",
+    "invoice_no": "INV20261118007",
+    "note": ""
+  },
+  {
+    "date": "2026-11-19",
+    "merchant": "滴滴出行",
+    "amount": 46.50,
+    "category": "交通",
+    "invoice_no": "DD20261119114",
+    "note": ""
+  },
+  {
+    "date": "2026-11-19",
+    "merchant": "如家酒店（国贸店）",
+    "amount": 328.00,
+    "category": "住宿",
+    "invoice_no": "RJ20261119009",
+    "note": ""
+  },
+  {
+    "date": "2026-11-20",
+    "merchant": null,
+    "amount": null,
+    "category": "其他",
+    "invoice_no": "",
+    "note": "照片模糊，商户名称和金额无法识别，请提供清晰照片"
+  },
+  {
+    "date": "2026-11-21",
+    "merchant": "顺丰速运",
+    "amount": 28.00,
+    "category": "办公用品",
+    "invoice_no": "SF20261121335",
+    "note": ""
+  },
+  {
+    "date": "2026-11-22",
+    "merchant": "中国移动",
+    "amount": 128.00,
+    "category": "通讯",
+    "invoice_no": "CM20261122881",
+    "note": ""
+  },
+  {
+    "date": "2026-11-22",
+    "merchant": "全季酒店",
+    "amount": null,
+    "category": "住宿",
+    "invoice_no": "QJ20261122456",
+    "note": "金额栏被折痕遮挡，疑似298.00或398.00"
+  }
+]
